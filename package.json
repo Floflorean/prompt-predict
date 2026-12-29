@@ -1,0 +1,20 @@
+{
+  "name": "prompt-predict",
+  "version": "2.1.0",
+  "description": "Codex-style single next-reply prediction plugin for Antigravity.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-ui.mjs",
+    "test": "node --test test/server.test.mjs",
+    "install-plugin": "node scripts/install-plugin.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}
