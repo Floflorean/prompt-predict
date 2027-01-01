@@ -2,6 +2,6 @@
   "name": "prompt-predict",
   "displayName": "Prompt Predict",
   "version": "2.1.0",
-  "description": "Codex-style single next-reply prediction: renders one quiet, clickable predicted reply chip in Saulo's voice right beneath the assistant's answer.",
-  "author": "Saulo"
+  "description": "Codex-style single next-reply prediction: renders one quiet, clickable predicted reply chip in the user's voice right beneath the assistant's answer.",
+  "author": "Floflorean"
 }

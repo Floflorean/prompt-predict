@@ -25,7 +25,7 @@ After writing its full reply, the assistant applies `rules/prompt-predict.md` an
 
 ## Install & Customize
 
-`rules/prompt-predict.md` is tailored to the author's voice and phrasing. Edit it to match your own style before running `npm run install-plugin`.
+`rules/prompt-predict.md` works out of the box by mirroring your voice from the conversation, and you can optionally customize it further before running `npm run install-plugin`.
 
 ```powershell
 npm install

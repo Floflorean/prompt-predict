@@ -2,7 +2,7 @@
 
 Codex-style single next-reply prediction for Antigravity.
 
-- **One prediction per turn:** After writing the full answer, the assistant pauses to predict the *single* message Saulo would most naturally type next in his own voice, and calls `suggest_reply({ reply })`.
+- **One prediction per turn:** After writing the full answer, the assistant pauses to predict the *single* message the user would most naturally type next in their own voice, and calls `suggest_reply({ reply })`.
 - **Inline quiet pill (`ui://prompt-predict/chip.html`):** Offline single-file MCP App (`esbuild` + `@modelcontextprotocol/ext-apps`) synced with host light/dark theme variables.
   - Click (or `Tab`/`Enter`) sends straight into the active chat via `app.sendMessage()`.
   - Hover pencil (`✎`) or `E` edits in place without layout jump (`Enter` sends, `Esc` cancels).
